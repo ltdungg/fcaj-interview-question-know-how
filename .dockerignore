@@ -1,0 +1,11 @@
+.git
+.env
+*.md
+Logo FCAJ/
+
+.claude
+.kiro
+.idea
+.vscode
+
+.agent/

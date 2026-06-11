@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm test *)",
+      "Bash(npm run *)",
+      "Bash(./venv/Scripts/python -m pytest)",
+      "Bash(docker compose *)",
+      "Bash(python -m compileall \"d:/FCAJ/interview-questions-know-how/backend/app\")",
+      "Bash(python -c \"import urllib.request; print\\(urllib.request.urlopen\\('http://localhost:8000/'\\).read\\(\\).decode\\(\\)\\)\")",
+      "Bash(python -c \"import urllib.request; print\\(urllib.request.urlopen\\('http://localhost/'\\).status\\)\")",
+      "WebSearch"
+    ]
+  }
+}
